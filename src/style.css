@@ -1,0 +1,192 @@
+/* ==============================
+   Global Styling
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 50px 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+}
+
+
+/* ==============================
+   Main Container
+================================= */
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ==============================
+   Heading
+================================= */
+
+h1 {
+    text-align: center;
+    color: #4f46e5;
+    font-size: 30px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   Labels
+================================= */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #374151;
+}
+
+
+/* ==============================
+   Input Fields
+================================= */
+
+input[type="text"] {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 8px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #f9fafb;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #6366f1;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+
+/* ==============================
+   Buttons
+================================= */
+
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #4f46e5, #3730a3);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(79, 70, 229, 0.3);
+}
+
+input[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+
+/* ==============================
+   Save Message
+================================= */
+
+#studentSaved {
+    margin-top: 12px;
+    text-align: center;
+    color: #16a34a;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   Student Table
+================================= */
+
+#showStudents {
+    margin-top: 25px;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+th {
+    padding: 15px 10px;
+    background: #4f46e5;
+    color: #ffffff;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #eef2ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ==============================
+   Responsive Design
+================================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+    .container {
+        padding: 22px 16px;
+    }
+    h1 {
+        font-size: 23px;
+    }
+    th,
+    td {
+        padding: 10px 7px;
+        font-size: 12px;
+    }
+}
