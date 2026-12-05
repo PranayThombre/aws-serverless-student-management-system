@@ -693,6 +693,9 @@ Frontend Displays Records
 ```
 
 ---
+![Deploy]("screenshots/04-student-added-successfully.png")
+
+---
 
 ## 🛠️ Common Issues and Troubleshooting
 
